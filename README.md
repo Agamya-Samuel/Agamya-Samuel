@@ -95,20 +95,6 @@
 
 
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Agamya-Samuel">
-    <img src="https://github-readme-stats.vercel.app/api?username=Agamya-Samuel&show_icons=true&hide=issues&show=reviews,prs_merged,prs_merged_percentage&theme=vue-dark&count_private=true" alt="Agamya Samuel's GitHub Stats" />
-  </a>
-  </br>
-  <a href="https://github.com/Agamya-Samuel">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Agamya-Samuel&theme=vue-dark&hide_border=true" alt="Agamya Samuel's GitHub Streak" />
-  </a>
-</p>
-
-
-
 ## 🤝 Let’s Connect
 
 - 🏢 LinkedIn: [Agamya Samuel](https://www.linkedin.com/in/agamyasamuel)
