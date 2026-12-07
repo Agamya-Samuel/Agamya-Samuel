@@ -1,103 +1,56 @@
-<!--
-## Hi there 👋
+# Agamya Samuel
 
-![Agamya-Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Agamya-Samuel&show_icons=true&hide=issues&show=reviews,prs_merged,prs_merged_percentage&theme=transparent)
+**AI / agentic engineer** building products, developer tools, and open source.
 
-![Harlok's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=AgamyaSamuel)
--->
-# Hi there, I’m Agamya Samuel 👋
+I build LLM-powered systems end to end — LangGraph agents, FastAPI services, typed SDKs, and the infrastructure they run on. I contribute to Wikimedia and Indic-language open source.
 
-**Full Stack Developer & DevOps Engineer** by Profession.
+[![Website](https://img.shields.io/badge/agamya.dev-000?style=flat-square&logo=googlechrome&logoColor=white)](https://agamya.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/agamyasamuel)
+[![X](https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white)](https://x.com/AgamyaSamuel)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:github@agamya.dev)
 
-**Open Source Adocate** by Passion.
+## Selected work
 
->building scalable web applications since 2023, automating CI/CD pipelines, and streamlining development workflows. Experienced in combining Frontend and Backend expertise with Cloud Platforms and containerization to deliver robust, high-availability solutions while ensuring seamless integration and efficient software delivery across environments.
+| Project | Description |
+|:--|:--|
+| [**bigship-ai-agent**](https://github.com/Agamya-Samuel/bigship-ai-agent) | FastAPI microservice running a LangGraph + LangChain agent that drives the Bigship shipping API through `bigship-sdk`, with per-session memory and encrypted credential storage. |
+| [**bigship-sdk**](https://github.com/Agamya-Samuel/bigship-sdk) | Typed TypeScript SDK for the Bigship Unified Outbound API (orders, rates, couriers, tracking, manifests, wallet), published to npm as `@agamya/bigship-sdk` with a workflow builder, hooks, and retries. |
+| [**indic-book-metadata-extractor**](https://github.com/Agamya-Samuel/indic-book-metadata-extractor) | AI-vision pipeline that extracts 49 bibliographic fields from scanned Indic-language books across all 22 scheduled Indian languages, exporting to Google Sheets / CSV / Excel. |
+| [**English-Learners-VC**](https://github.com/Agamya-Samuel/English-Learners-VC) | LiveKit-powered voice-chat platform for English learners (Next.js, Drizzle). |
+| [**community-management**](https://github.com/Agamya-Samuel/community-management) | Hierarchy-based community and event platform: chapters and sub-chapters, OAuth, ticketing and QR check-in. |
+| [**disaster-response-coordination-platform-nx**](https://github.com/Agamya-Samuel/disaster-response-coordination-platform-nx) | Nx monorepo (TypeScript / Express) for coordinating disaster response. |
 
+## Open source
 
+Merged into projects I don't own:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/agamyasamuel)
-[![GitHub followers](https://img.shields.io/github/followers/Agamya-Samuel?label=Followers&style=for-the-badge)](https://github.com/Agamya-Samuel/?tab=followers)
+- **WikiEval / wikicontest** (`indictechcom/wikicontest`) — [#172](https://github.com/indictechcom/wikicontest/pull/172) GitHub Actions deployment, [#160](https://github.com/indictechcom/wikicontest/pull/160) Outreach Dashboard integration, [#143](https://github.com/indictechcom/wikicontest/pull/143) migrations refactor, [#141](https://github.com/indictechcom/wikicontest/pull/141) auto-attach template
+- **CVMFS** — [cvmfs/cvmfs#4067](https://github.com/cvmfs/cvmfs/pull/4067), gateway test timeout
+- **Wiki Education Dashboard** — [WikiEducationFoundation/WikiEduDashboard#6629](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/6629), Redux reducer tests
+- **WSL documentation** — [MicrosoftDocs/WSL#2446](https://github.com/MicrosoftDocs/WSL/pull/2446), install-command fix
+- **Dokploy** — filed [Dokploy/dokploy#6229](https://github.com/Dokploy/dokploy/issues/6229), opened fix [Dokploy/dokploy#6234](https://github.com/Dokploy/dokploy/pull/6234)
+- Smaller fixes in [gdgprayagraj/gdg-prayagraj](https://github.com/gdgprayagraj/gdg-prayagraj), [hanishrao/collective-ai-tools](https://github.com/hanishrao/collective-ai-tools), and [Syed-Musa/SkyCast-WeatherApp](https://github.com/Syed-Musa/SkyCast-WeatherApp).
 
+## Achievements
 
+- Scaled an e-commerce platform from 0 to 10,000 daily active users in 6 months at 99.95% uptime.
+- Cut average database query latency 60% with PostgreSQL indexing and Redis caching.
+- Spoke at Wikimedia sessions on SQL and contribution tooling — [SQL Basics to Advanced](https://youtu.be/uiZkMpf9bgU?si=5hPxzHDOjGkbN-Ci&t=2892) · [Essential Tools for Wiki Contribution](https://youtu.be/OaEObj1gYzE?si=oIlcbTh2p32lnhaw&t=2882).
 
-## 🎤 Talks & Presentations
+## Certification
 
-| 🎯 Topic | 📝 Description | 🔗 Link |
-|:---|:---|:---|
-| **SQL Basics to Advanced** | A comprehensive session covering SQL fundamentals to advanced concepts, including practical query writing and their application within MediaWiki for effective data management. | <a href="https://youtu.be/uiZkMpf9bgU?si=5hPxzHDOjGkbN-Ci&t=2892" target="_blank">Watch on YouTube</a> |
-| **Essential Tools for Wiki Contribution** | An introduction to tools like Phabricator, XTools, and other platforms that streamline contributions to Wikimedia projects, featuring an engaging Q&A with participants. | [Watch on YouTube](https://youtu.be/OaEObj1gYzE?si=oIlcbTh2p32lnhaw&t=2882) |
+- Google Cloud Professional Cloud Architect
 
+## Technical interests
 
+- **Languages:** TypeScript, Python, JavaScript, Go
+- **AI:** LangGraph, LangChain, LLM agents, RAG
+- **Backend:** FastAPI, Node.js, PostgreSQL, Redis
+- **Infrastructure:** Docker, AWS, GCP, CI/CD
 
-## 🎯 Key Achievements
+## Connect
 
-- **Scaled** an e‑commerce platform from 0 to 10,000 daily active users in 6 months, achieving 99.95% uptime under peak load.  
-- **Architected** and deployed a microservices‑based HRMS on AWS, reducing CI/CD pipeline failures by 80% and deployment time from 20 to 5 minutes.  
-- **Led** open‑source contributions: merged 15+ pull requests into community libraries (e.g., [react‑table](https://github.com/tannerlinsley/react-table), [express-validator](https://github.com/express-validator/express-validator)).  
-- **Optimized** database performance: cut average query latency by 60% using PostgreSQL indexing and Redis caching.  
-- **Published** technical articles (Medium, Dev.to) totalling 20k+ reads, covering topics like CI/CD best practices and advanced GraphQL patterns.  
-
-
-
-## 💼 Featured Projects
-
-### 🔥 [Event Ticketing Platform with QR Check-in](https://github.com/Agamya-Samuel/shuats-ticketing-platform)  
-**Role:** Lead Full‑stack Developer  
-**Stack:** NextJs · Express · MongoDB · Docker · AWS  
-**Highlights:**
-- Event analytics dashboard
-- Graphs and charts using `recharts`
-- Cut API response times by 70% using query optimizations and connection pooling.
-- Integrated role‑based access control, securing four distinct user tiers.
-
-
-
-### 📊 [Quiz App](https://github.com/Agamya-Samuel/shuats-quiz-app)  
-**Role:** Backend + Frontend Architect  
-**Stack:** NextJS · PostgreSQL · Redis · Kubernetes  
-**Highlights:**  
-- **Security**: Data encryption, anti-cheating measures
-- Exam creation and scheduling
-- Question bank management
-- Real-time monitoring
-- Comprehensive reporting and analytics
-
-
-
-## 🛠️ Tech & Tools
-
-<!-- Monorepo -->
-![Nx](https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white)
-
-<!-- Frontend -->
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-
-<!-- Backend -->
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
-<!-- Databases -->
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-<!-- DevOps -->
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-
-
-## 🤝 Let’s Connect
-
-- 🏢 LinkedIn: [Agamya Samuel](https://www.linkedin.com/in/agamyasamuel)
-<!--
-- 📧 Email: your.email@example.com
-- 🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- Website: [agamya.dev](https://agamya.dev)
+- LinkedIn: [in/agamyasamuel](https://linkedin.com/in/agamyasamuel)
+- X: [@AgamyaSamuel](https://x.com/AgamyaSamuel)
+- Email: [github@agamya.dev](mailto:github@agamya.dev)
