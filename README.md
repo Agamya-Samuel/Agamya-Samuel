@@ -18,7 +18,6 @@ I build LLM-powered systems end to end — LangGraph agents, FastAPI services, t
 | [**indic-book-metadata-extractor**](https://github.com/Agamya-Samuel/indic-book-metadata-extractor) | AI-vision pipeline that extracts 49 bibliographic fields from scanned Indic-language books across all 22 scheduled Indian languages, exporting to Google Sheets / CSV / Excel. |
 | [**English-Learners-VC**](https://github.com/Agamya-Samuel/English-Learners-VC) | LiveKit-powered voice-chat platform for English learners (Next.js, Drizzle). |
 | [**community-management**](https://github.com/Agamya-Samuel/community-management) | Hierarchy-based community and event platform: chapters and sub-chapters, OAuth, ticketing and QR check-in. |
-| [**disaster-response-coordination-platform-nx**](https://github.com/Agamya-Samuel/disaster-response-coordination-platform-nx) | Nx monorepo (TypeScript / Express) for coordinating disaster response. |
 
 ## Open source
 
